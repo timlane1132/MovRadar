@@ -1,0 +1,23 @@
+.nav-grid {
+  display: flex;
+  align-items: center;
+  gap: 7rem;
+  margin: 1rem 3rem;
+}
+
+.nav-grid ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  font-size: 1.2rem;
+}
+
+.nav-link {
+  color: var(--color-text-secondary-dark);
+  transition: var(--transition);
+}
+
+.nav-link:hover {
+  color: var(--color-primary);
+}
