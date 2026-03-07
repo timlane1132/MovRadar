@@ -7,10 +7,17 @@
   text-decoration: none;
   list-style: none;
   border: none;
+  scrollbar-width: none;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
 }
 
 :root {
-  --color-primary: #a60254;
+  --color-primary: #b20059;
   --color-primary-dark: #850043;
   --color-primary-darker: #650034;
   --color-primary-light: #d63a7f;
@@ -26,9 +33,9 @@
 
   --color-border-dark: #2e2e2e;
 
-  --transition: all 300ms ease;
+  --transition: all 200ms ease;
 
-  --container-lg: 80%;
+  --container-lg: 90%;
   --container-md: 90%;
 }
 
@@ -36,20 +43,22 @@
 
 body {
   font-family: "Montserrat", sans-serif;
-  /* background-color: var(--color-bg-main-dark); */
   color: var(--color-text-primary-dark);
-  background:
+  /* background:
     radial-gradient(circle at 20% 20%, rgba(166, 2, 84, 0.08), transparent 40%),
     radial-gradient(circle at 80% 80%, rgba(166, 2, 84, 0.06), transparent 50%),
-    #0f0f12;
+    #0f0f12; */
+  background: #fff;
   letter-spacing: 1.2px;
-  line-height: 1.7;
+  min-height: 100vh;
   overflow-x: hidden;
   overflow-x: hidden;
 }
 
 h1 {
   font-size: 3rem;
+  line-height: 1.2;
+  font-weight: 400;
 }
 
 h2 {
@@ -87,12 +96,12 @@ a {
 }
 
 .logo {
-  height: 3rem;
+  height: 4rem;
   display: inline-block;
 }
 
-.section {
-  margin-top: 10rem;
+section {
+  margin-top: 3rem;
 }
 
 .section-head {
@@ -105,4 +114,61 @@ img {
   display: block;
   object-fit: cover;
   width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.header {
+  font-weight: 500;
+  font-size: 2.2rem;
+  margin: 3rem 0 0 0;
+  display: inline-block;
+  padding: 0 1rem;
+  text-transform: uppercase;
+  position: relative;
+  z-index: 1;
+}
+
+.header::after {
+  content: "";
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  background: var(--gradient-primary);
+  transform: skew(-15deg);
+  left: 0;
+  z-index: -1;
+}
+
+/* .section-container {
+  max-width: 90%;
+} */
+
+.section-header {
+  font-weight: 500;
+  font-size: 1.8rem;
+  color: var(--color-primary);
+}
+
+/* media queries */
+
+@media screen and (max-width: 1024px) {
+  .header {
+    font-size: 1.4rem;
+    margin-top: 2rem;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .section-header {
+    font-size: 1.4rem;
+  }
+
+  section {
+    margin-top: 2rem;
+  }
+
+  .logo {
+    height: 2.5rem;
+  }
 }

@@ -1,0 +1,33 @@
+.grid-container {
+  margin: 2rem 0;
+  position: relative;
+}
+
+.grid-container::after {
+  content: "";
+  background: linear-gradient(to right, #33333300, #000000);
+  height: 100%;
+  width: 8%;
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+.movies {
+  display: flex;
+  gap: 2rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+/* media queries */
+
+@media screen and (max-width: 600px) {
+  .grid-container {
+    margin: 1rem 0;
+  }
+
+  .movies {
+    gap: 1rem;
+  }
+}

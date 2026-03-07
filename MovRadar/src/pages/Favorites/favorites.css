@@ -1,0 +1,40 @@
+.favorite-movies {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 3rem 3rem;
+  margin-top: 5rem;
+}
+
+.favorites-container .pre-text {
+  font-size: 2.4rem;
+  color: var(--color-text-secondary-dark);
+  display: inline-block;
+  position: absolute;
+  top: calc(50% - 2rem);
+  left: 50%;
+  transform: translate(-50%, 0);
+}
+
+/* media queries  */
+
+@media screen and (max-width: 1024px) {
+  .favorite-movies {
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 85%;
+    margin: 3rem auto;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .favorite-movies {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    max-width: 90%;
+    margin: 2rem auto;
+  }
+
+  .favorites-container .pre-text {
+    font-size: 1.1rem;
+    top: calc(50% - 1.5rem);
+  }
+}

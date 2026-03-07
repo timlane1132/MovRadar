@@ -1,8 +1,9 @@
 .banner-container {
-  max-width: 50%;
+  max-width: 90%;
 }
 
 .banner {
+  height: 25rem;
   border-radius: 2rem;
   overflow: hidden;
   position: relative;
@@ -26,35 +27,71 @@
 .banner h1 {
   position: absolute;
   color: var(--color-text-primary-dark);
-  font-size: 3.6rem;
+  font-size: 3.2rem;
   bottom: 3rem;
   left: 7rem;
   z-index: 100;
 }
 
-button {
+.banner button {
   position: absolute;
   font-size: 3.6rem;
   top: 0;
   background: transparent;
   opacity: 0;
   height: 100%;
-  width: 5rem;
+  width: 10rem;
   z-index: 100;
   transition: var(--transition);
 }
 
-button:hover {
+.banner button:hover {
   color: var(--color-text-secondary-dark);
   opacity: 1;
 }
 
-.btn-prev {
+.banner .btn-prev {
   left: 0;
   background: linear-gradient(to right, #000000d4, #11101100);
 }
 
-.btn-next {
+.banner .btn-next {
   right: 0;
   background: linear-gradient(to left, #000000d4, #11101100);
+}
+
+/* media queries */
+
+@media screen and (max-width: 1024px) {
+  .banner {
+    height: 18rem;
+  }
+
+  .banner h1 {
+    font-size: 2rem;
+    bottom: 1.5rem;
+    left: 2rem;
+  }
+
+  .banner button {
+    font-size: 2.4rem;
+    width: 7rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .banner {
+    height: 10rem;
+  }
+
+  .banner h1 {
+    font-size: 1.2rem;
+    bottom: 1rem;
+    left: 1rem;
+  }
+
+  .banner button {
+    font-size: 1.8rem;
+    width: 5rem;
+  }
 }

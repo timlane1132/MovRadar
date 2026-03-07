@@ -1,0 +1,32 @@
+.trending-movies {
+  margin-top: 5rem;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  max-width: 100%;
+}
+
+/* media queries */
+
+@media screen and (max-width: 1024px) {
+  .trending-container {
+    margin-top: 1rem;
+  }
+
+  .trending-movies {
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 90%;
+    margin: 3rem auto;
+    gap: 1rem;
+    justify-content: center;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .trending-movies {
+    grid-template-columns: repeat(2, 1fr);
+    margin: 2rem auto;
+  }
+}

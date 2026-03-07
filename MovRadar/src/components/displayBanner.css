@@ -1,0 +1,43 @@
+.ban {
+  position: relative;
+}
+
+.ban img {
+  border-radius: 1.5rem;
+  width: 15rem;
+}
+
+.fav-icon {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  font-size: 1.6rem;
+}
+
+.ban p {
+  position: absolute;
+  top: 1.5rem;
+  /* left: 1.5rem; */
+  padding: 0.2rem 0.5rem;
+  border-radius: 0 10px 0 0;
+  background: var(--color-primary);
+}
+
+/* media queries */
+
+@media screen and (max-width: 600px) {
+  .ban img {
+    width: 10rem;
+  }
+
+  .ban p {
+    font-size: 0.6rem;
+    top: 1.2rem;
+  }
+
+  .ban .fav-icon {
+    font-size: 1.2rem;
+    top: 1rem;
+    right: 1rem;
+  }
+}
